@@ -1,0 +1,11 @@
+{
+  "slots": 6,
+  "periods": [
+    {"name": "Deep winter",  "months": [1, 2],   "hues": [348, 24, 42, 175, 160, 330], "saturation": 68, "accent": 348},
+    {"name": "Spring",       "months": [3, 4],   "hues": [12, 42, 95, 335, 172, 28],   "saturation": 85, "accent": 12},
+    {"name": "Early summer", "months": [5, 6],   "hues": [125, 88, 48, 165, 30, 140],  "saturation": 75, "accent": 125},
+    {"name": "High summer",  "months": [7, 8],   "hues": [140, 75, 46, 38, 105, 28],   "saturation": 72, "accent": 46},
+    {"name": "Autumn",       "months": [9, 10],  "hues": [14, 26, 38, 46, 352, 70],    "saturation": 78, "accent": 26},
+    {"name": "Late autumn",  "months": [11, 12], "hues": [345, 20, 40, 150, 320, 8],   "saturation": 70, "accent": 20}
+  ]
+}
